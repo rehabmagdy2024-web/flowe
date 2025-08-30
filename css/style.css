@@ -1,0 +1,78 @@
+body{
+   overflow-x: hidden;
+}
+
+header.navbar{
+    position:fixed !important;
+ }
+ .navbar-toggler{
+    color:  #f2e3e8 !important;
+ }
+ .navbar-toggler-icon{
+    background-color: rgb(142, 25, 99);
+    border-color: aliceblue;
+ }
+ .nav-link{
+    color: white !important;  
+    font-size: medium;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin-right: 28PX;
+}
+.nav-link:hover {
+    color: #ff4081 !important; 
+    background-color: #0f0c0c20; 
+   border-bottom:2px solid rgb(92, 22, 67)  !important; 
+}
+section {
+  padding-top: 80px;  
+}
+.home {
+    margin-top:1px;  
+  
+}
+
+.Contact{
+   margin: o;
+    text-align: left;
+      padding: 250px;
+   align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    height: 600px;
+   color: aliceblue;
+}
+
+.Contact button{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial;
+   color: white ; 
+   border: none;
+   background-color: #635353b1;
+    border-radius: 10px;
+   border-bottom:3px  solid rgb(120, 25, 87);
+
+}
+ 
+  
+ .About{
+text-align: center;
+margin-bottom: auto;
+background-color:white;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial;
+ }
+ .ser{
+   text-align: center;
+background-color:white;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial;
+ }
+ h1.ser{
+   background-color: rgb(130, 10, 62);
+ }
+ h2.mb-4{
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial;
+ }
+ 
+ 
+ /*footer*/
+ 
+
+
+
